@@ -1,0 +1,29 @@
+package music.visualizer;
+
+import net.fabricmc.api.ModInitializer;
+import net.minecraft.resources.Identifier;
+
+import music.visualizer.block.ModBlocks;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+public class MusicVisualizer implements ModInitializer {
+
+    public static final String MOD_ID = "music-visualizer";
+
+    public static final Logger LOGGER =
+            LoggerFactory.getLogger(MOD_ID);
+
+    @Override
+    public void onInitialize() {
+
+        ModBlocks.initialize();
+
+        LOGGER.info("Music Visualizer initialized!");
+    }
+
+    public static Identifier id(String path) {
+        return Identifier.fromNamespaceAndPath(MOD_ID, path);
+    }
+}

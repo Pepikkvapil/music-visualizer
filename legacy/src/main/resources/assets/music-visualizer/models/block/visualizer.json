@@ -1,0 +1,92 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "music-visualizer:block/visualizer",
+    "body": "music-visualizer:block/visualizer_body",
+    "accent": "music-visualizer:block/visualizer_accent"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#body",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#body",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#body",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#body",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#body",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#body",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#accent",
+          "cullface": "north",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#accent",
+          "cullface": "south",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#accent",
+          "cullface": "east",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#accent",
+          "cullface": "west",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#accent",
+          "cullface": "up",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#accent",
+          "cullface": "down",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}
