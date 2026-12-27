@@ -32,6 +32,10 @@ bin/
 
 run/
 
+# Local archives and publishing drafts
+/legacy/
+/MODRINTH-DRAFT.md
+
 # java
 
 hs_err_*.log

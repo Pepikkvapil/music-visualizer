@@ -5,13 +5,14 @@
 	"name": "Music Visualizer",
 	"description": "Local Spotify visualizers anchored to blocks on any server.",
 	"authors": [
-		"Me!"
+		"Pepikkvapil"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/Pepikkvapil/music-visualizer",
+		"sources": "https://github.com/Pepikkvapil/music-visualizer",
+		"issues": "https://github.com/Pepikkvapil/music-visualizer/issues"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/music-visualizer/icon.png",
 	"environment": "client",
 	"mixins": ["music-visualizer.client.mixins.json"],
